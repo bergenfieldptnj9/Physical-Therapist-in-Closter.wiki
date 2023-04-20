@@ -23,10 +23,13 @@ Physical Therapist in Closter are now using approaches to treating and managing 
 **Our Location:**
 
 _**[Bergenfield Physical Therapy](https://www.bergenfieldptnj.com/)**_
+
 253 S Washington Ave, Bergenfield, NJ 07621
 
 Phone / Fax : (201) 338-4053
+
 E: _**[info@bergenfieldptnj.com](mailto:info@bergenfieldptnj.com)**_
 
 Monday-Friday 8:00 am - 8:00 pm
+
 Saturday Call In For Availability!
